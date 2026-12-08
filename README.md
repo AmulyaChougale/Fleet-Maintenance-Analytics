@@ -61,8 +61,7 @@ Without consolidated analytics, identifying high-cost vehicle types, frequent in
 - Highlighted frequent and high-cost incident categories to identify areas requiring greater maintenance attention.
 - Revealed depot-wise maintenance cost variations, enabling comparison of maintenance spending across locations.
 - Analyzed downtime across vehicle age groups to understand the relationship between vehicle age and maintenance requirements.
-- Consolidated fleet maintenance data into an interactive dashboard, enabling quicker performance analysis and more informed operational planning.
-
+  
 ##  Dashboard Preview
 ![Fleet_Analytics Dashboard](dashboard/Fleet%20Analytics_snapshot.jpg)
 
