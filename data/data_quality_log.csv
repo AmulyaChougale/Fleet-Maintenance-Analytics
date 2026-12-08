@@ -1,0 +1,13 @@
+incident_id,vehicle_id,incident_date,incident_type,downtime_hours,maintenance_cost,maintenance_type,issue
+INC0154,V001,08-02-2025,Cooling System Failure,23.1,456.35,Unplanned,same_day_double_log
+INC0286,V001,08-02-2025,Cooling System Failure,24.2,371.28,Planned,same_day_double_log
+INC0856,V015,02-03-2026,Transmission Issue,38.9,1094.82,Unplanned,same_day_double_log
+INC0861,V015,02-03-2026,Transmission Issue,35.8,1161.31,Unplanned,same_day_double_log
+INC0003,V028,22-07-2025,Transmission Issue,52.3,655.06,Unplanned,same_day_double_log
+INC0347,V028,22-07-2025,Transmission Issue,12.8,1158.49,Unplanned,same_day_double_log
+INC0192,V032,30-08-2025,Transmission Issue,30.2,656.05,Unplanned,same_day_double_log
+INC0216,V032,30-08-2025,Transmission Issue,25.9,1484.79,Planned,same_day_double_log
+INC0028,V040,27-02-2025,Electrical Fault,5.7,120.85,Unplanned,same_day_double_log
+INC0323,V040,27-02-2025,Electrical Fault,10.3,346.03,Planned,same_day_double_log
+INC0209,V040,28-02-2026,Brake Failure,3.9,269.65,Unplanned,same_day_double_log
+INC0591,V040,28-02-2026,Brake Failure,10.4,132.9,Planned,same_day_double_log

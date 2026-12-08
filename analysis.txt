@@ -1,0 +1,42 @@
+INCIDENTS TABLE         VEHICLES TABLE
+incident_id		vehicle_id	
+vehicle_id   		vehicle_type	
+incident_date		depot	
+incident_type		vehicle_age_years	
+downtime_hours		purchase_year
+maintenance_cost
+maintenance_type
+
+
+
+ranking the vehicles with the most downtime,incidents
+ranking the vehicles  by maintenance cost   
+the most occurring incident_type and total maintenance cost incurred
+ranking the depot that has max maintenance cost
+incident_type classification
+downtime by vehicle_age	
+
+
+Analysis
+	Downtime and incident ranking by vehicle type(Horizontal Barchart)
+	Maintenance cost by vehicle type(Vertical barchart)
+	Incident frequency and maintenance cost(barchart)
+	Depot maintenance cost ranking(barchart)
+	Incident type (pie chart) 
+	Downtime by vehicle age(Linechart)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
