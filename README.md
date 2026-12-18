@@ -9,7 +9,7 @@ The Fleet Analytics project provides insights into vehicle maintenance performan
 - Analyze maintenance costs across vehicle types and depots
 - Understand incident frequency and distribution
 - Evaluate downtime based on vehicle age
-- Support better fleet maintenance plannin
+- Support better fleet maintenance planning.
 
 
 ##  Tech Stack
@@ -63,5 +63,5 @@ Without consolidated analytics, identifying high-cost vehicle types, frequent in
 - Analyzed downtime across vehicle age groups to understand the relationship between vehicle age and maintenance requirements.
   
 ##  Dashboard Preview
-![Fleet_Analytics Dashboard](dashboard/Fleet%20Analytics_snapshot.jpg)
+##![Fleet_Analytics Dashboard](dashboard/Fleet%20Analytics_snapshot.jpg)
 
